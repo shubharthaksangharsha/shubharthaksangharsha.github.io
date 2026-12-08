@@ -1,5 +1,5 @@
 :HL["/_next/static/chunks/11mr7gvu5fsog.css","style"]
-:HL["/_next/static/chunks/3-icniuplz_ef.css","style"]
-:HL["/_next/static/chunks/3bgxyzqwgg0-j.css","style"]
+:HL["/_next/static/chunks/2a-brf4j7r43f.css","style"]
+:HL["/_next/static/chunks/2jmcwtvhrkp61.css","style"]
 :HL["/images/shubh_portrait.webp","image",{"type":"image/webp","fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"NFYHdxu3OwpPDXDdpJ_uR"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"jagty91fGCq5EVW3gH-uK"}
